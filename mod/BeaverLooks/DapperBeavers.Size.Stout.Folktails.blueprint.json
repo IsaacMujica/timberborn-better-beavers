@@ -1,0 +1,12 @@
+{
+  "BeaverLookSpec": {
+    "Id": "DapperBeavers.Size.Stout.Folktails",
+    "Factions": [
+      "Folktails"
+    ],
+    "Chance": 0.1765,
+    "Group": "DapperBeavers.Size",
+    "Priority": 1,
+    "Size": 1.06
+  }
+}

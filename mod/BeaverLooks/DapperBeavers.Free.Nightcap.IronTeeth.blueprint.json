@@ -1,0 +1,14 @@
+{
+  "BeaverLookSpec": {
+    "Id": "DapperBeavers.Free.Nightcap.IronTeeth",
+    "Factions": [
+      "IronTeeth"
+    ],
+    "Age": "Adult",
+    "NoJob": true,
+    "Chance": 0.0667,
+    "Group": "DapperBeavers.FreeHat",
+    "Priority": 3,
+    "HatModel": "DapperBeavers/DapperBeavers.Free.Nightcap.IronTeeth.Model.blueprint"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "BeaverLookSpec": {
+    "Id": "DapperBeavers.Fur.DarkBoots.Folktails",
+    "Factions": [
+      "Folktails"
+    ],
+    "Chance": 0.0486,
+    "Group": "DapperBeavers.Fur",
+    "Priority": 4,
+    "Mark": "DapperBeavers/DapperBeavers.Fur.DarkBoots.Folktails",
+    "PictureSize": 512
+  }
+}

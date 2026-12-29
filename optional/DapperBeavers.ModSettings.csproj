@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The page itself. Shipped as .bin, and loaded only when Mod Settings is installed. -->
+  <PropertyGroup><TargetFramework>netstandard2.1</TargetFramework><LangVersion>latest</LangVersion><TreatWarningsAsErrors>true</TreatWarningsAsErrors><DebugType>none</DebugType><PathMap>$(MSBuildProjectDirectory)=/src</PathMap><EnableDefaultCompileItems>false</EnableDefaultCompileItems><Version>0.2.0.2</Version></PropertyGroup>
+  <ItemGroup>
+    <Compile Include="SwitchSettings.cs" />
+    <ProjectReference Include="../stubs/Bindito.Core/Bindito.Core.csproj" Private="false" />
+    <ProjectReference Include="../stubs/ModSettings.Core/ModSettings.Core.csproj" Private="false" />
+    <ProjectReference Include="../stubs/BeaverKit/BeaverKit.csproj" Private="false" />
+  </ItemGroup>
+</Project>

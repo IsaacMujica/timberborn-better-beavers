@@ -1,0 +1,16 @@
+{
+  "BeaverLookSpec": {
+    "Id": "DapperBeavers.Job.Woodworker.Folktails",
+    "Factions": [
+      "Folktails"
+    ],
+    "Age": "Adult",
+    "Workplaces": [
+      "LumberMill.Folktails",
+      "WoodWorkshop.Folktails",
+      "GearWorkshop.Folktails"
+    ],
+    "Priority": 10,
+    "HatModel": "DapperBeavers/DapperBeavers.Job.Woodworker.Folktails.Model.blueprint"
+  }
+}

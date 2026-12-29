@@ -1,0 +1,12 @@
+{
+  "BeaverLookSpec": {
+    "Id": "DapperBeavers.Size.Small.IronTeeth",
+    "Factions": [
+      "IronTeeth"
+    ],
+    "Chance": 0.15,
+    "Group": "DapperBeavers.Size",
+    "Priority": 2,
+    "Size": 0.94
+  }
+}

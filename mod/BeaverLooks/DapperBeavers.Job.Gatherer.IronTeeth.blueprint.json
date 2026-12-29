@@ -1,0 +1,14 @@
+{
+  "BeaverLookSpec": {
+    "Id": "DapperBeavers.Job.Gatherer.IronTeeth",
+    "Factions": [
+      "IronTeeth"
+    ],
+    "Age": "Adult",
+    "Workplaces": [
+      "GathererFlag.IronTeeth"
+    ],
+    "Priority": 10,
+    "HatModel": "DapperBeavers/DapperBeavers.Job.Gatherer.IronTeeth.Model.blueprint"
+  }
+}

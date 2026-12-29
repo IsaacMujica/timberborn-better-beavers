@@ -1,0 +1,14 @@
+{
+  "BeaverLookSpec": {
+    "Id": "DapperBeavers.Free.Acorncap.Folktails",
+    "Factions": [
+      "Folktails"
+    ],
+    "Age": "Adult",
+    "NoJob": true,
+    "Chance": 0.0625,
+    "Group": "DapperBeavers.FreeHat",
+    "Priority": 4,
+    "HatModel": "DapperBeavers/DapperBeavers.Free.Acorncap.Folktails.Model.blueprint"
+  }
+}

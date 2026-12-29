@@ -1,0 +1,15 @@
+{
+  "BeaverLookSpec": {
+    "Id": "DapperBeavers.Job.Hauler.Folktails",
+    "Factions": [
+      "Folktails"
+    ],
+    "Age": "Adult",
+    "Workplaces": [
+      "HaulingPost.Folktails",
+      "DistrictCrossing.Folktails"
+    ],
+    "Priority": 10,
+    "HatModel": "DapperBeavers/DapperBeavers.Job.Hauler.Folktails.Model.blueprint"
+  }
+}

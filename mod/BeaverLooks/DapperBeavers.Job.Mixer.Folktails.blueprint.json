@@ -1,0 +1,15 @@
+{
+  "BeaverLookSpec": {
+    "Id": "DapperBeavers.Job.Mixer.Folktails",
+    "Factions": [
+      "Folktails"
+    ],
+    "Age": "Adult",
+    "Workplaces": [
+      "Herbalist.Folktails",
+      "Refinery.Folktails"
+    ],
+    "Priority": 10,
+    "HatModel": "DapperBeavers/DapperBeavers.Job.Mixer.Folktails.Model.blueprint"
+  }
+}

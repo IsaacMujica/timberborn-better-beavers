@@ -1,0 +1,15 @@
+{
+  "BeaverLookSpec": {
+    "Id": "DapperBeavers.Job.Botmaker.Folktails",
+    "Factions": [
+      "Folktails"
+    ],
+    "Age": "Adult",
+    "Workplaces": [
+      "BotPartFactory.Folktails",
+      "BotAssembler.Folktails"
+    ],
+    "Priority": 10,
+    "HatModel": "DapperBeavers/DapperBeavers.Job.Botmaker.Folktails.Model.blueprint"
+  }
+}

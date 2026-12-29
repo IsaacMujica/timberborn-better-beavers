@@ -1,0 +1,16 @@
+{
+  "BeaverLookSpec": {
+    "Id": "DapperBeavers.Job.Woodworker.IronTeeth",
+    "Factions": [
+      "IronTeeth"
+    ],
+    "Age": "Adult",
+    "Workplaces": [
+      "IndustrialLumberMill.IronTeeth",
+      "WoodWorkshop.IronTeeth",
+      "GearWorkshop.IronTeeth"
+    ],
+    "Priority": 10,
+    "HatModel": "DapperBeavers/DapperBeavers.Job.Woodworker.IronTeeth.Model.blueprint"
+  }
+}

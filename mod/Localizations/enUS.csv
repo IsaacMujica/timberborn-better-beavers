@@ -1,0 +1,4 @@
+ID,Text,Comment
+DapperBeavers.Setting.JobHats,"Hats for jobs",
+DapperBeavers.Setting.NoJobHats,"Hats for beavers without a job",
+DapperBeavers.Setting.Fur,"Fur markings, coat tones and sizes",

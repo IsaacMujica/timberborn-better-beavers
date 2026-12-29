@@ -1,0 +1,15 @@
+{
+  "BeaverLookSpec": {
+    "Id": "DapperBeavers.Job.Printer.Folktails",
+    "Factions": [
+      "Folktails"
+    ],
+    "Age": "Adult",
+    "Workplaces": [
+      "PaperMill.Folktails",
+      "PrintingPress.Folktails"
+    ],
+    "Priority": 10,
+    "HatModel": "DapperBeavers/DapperBeavers.Job.Printer.Folktails.Model.blueprint"
+  }
+}

@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk"><!-- Names only, so that the mod builds without the game. Never shipped. -->
+  <PropertyGroup><TargetFramework>netstandard2.1</TargetFramework><LangVersion>latest</LangVersion><AssemblyVersion>0.0.0.0</AssemblyVersion><NoWarn>CS0067</NoWarn></PropertyGroup>
+  <ItemGroup><ProjectReference Include="../Timberborn.Modding/Timberborn.Modding.csproj" /><ProjectReference Include="../Timberborn.SettingsSystem/Timberborn.SettingsSystem.csproj" /></ItemGroup>
+</Project>

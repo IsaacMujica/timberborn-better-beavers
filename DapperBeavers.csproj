@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Better Beavers, code part: nothing but the settings page. -->
+  <PropertyGroup><TargetFramework>netstandard2.1</TargetFramework><LangVersion>latest</LangVersion><TreatWarningsAsErrors>true</TreatWarningsAsErrors><DebugType>none</DebugType><PathMap>$(MSBuildProjectDirectory)=/src</PathMap><EnableDefaultCompileItems>false</EnableDefaultCompileItems><Version>0.2.0.2</Version></PropertyGroup>
+  <ItemGroup>
+    <Compile Include="src/**/*.cs" />
+    <PackageReference Include="UnityEngine.Modules" Version="2021.3.33" ExcludeAssets="runtime" />
+    <ProjectReference Include="stubs/Bindito.Core/Bindito.Core.csproj" Private="false" />
+    <ProjectReference Include="stubs/Timberborn.ModManagerScene/Timberborn.ModManagerScene.csproj" Private="false" />
+  </ItemGroup>
+</Project>

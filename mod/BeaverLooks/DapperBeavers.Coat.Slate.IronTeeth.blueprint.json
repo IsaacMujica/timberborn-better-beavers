@@ -1,0 +1,12 @@
+{
+  "BeaverLookSpec": {
+    "Id": "DapperBeavers.Coat.Slate.IronTeeth",
+    "Factions": [
+      "IronTeeth"
+    ],
+    "Chance": 0.087,
+    "Group": "DapperBeavers.Coat",
+    "Priority": 3,
+    "Shade": "#B4C0CC"
+  }
+}

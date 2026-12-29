@@ -1,0 +1,16 @@
+{
+  "BeaverLookSpec": {
+    "Id": "DapperBeavers.Job.Waterhand.Folktails",
+    "Factions": [
+      "Folktails"
+    ],
+    "Age": "Adult",
+    "Workplaces": [
+      "WaterPump.Folktails",
+      "LargeWaterPump.Folktails",
+      "Discharge.Folktails"
+    ],
+    "Priority": 10,
+    "HatModel": "DapperBeavers/DapperBeavers.Job.Waterhand.Folktails.Model.blueprint"
+  }
+}

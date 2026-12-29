@@ -1,0 +1,9 @@
+{
+  "Children": {
+    "Model_Preserved": {
+      "TimbermeshSpec": {
+        "Model": "DapperBeavers/DapperBeavers.Job.Printer.Folktails.Model"
+      }
+    }
+  }
+}

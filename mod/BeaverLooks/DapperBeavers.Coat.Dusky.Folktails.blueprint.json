@@ -1,0 +1,12 @@
+{
+  "BeaverLookSpec": {
+    "Id": "DapperBeavers.Coat.Dusky.Folktails",
+    "Factions": [
+      "Folktails"
+    ],
+    "Chance": 0.08,
+    "Group": "DapperBeavers.Coat",
+    "Priority": 4,
+    "Shade": "#B8A8A0"
+  }
+}

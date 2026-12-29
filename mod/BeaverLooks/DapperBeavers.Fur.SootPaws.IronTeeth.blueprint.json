@@ -1,0 +1,13 @@
+{
+  "BeaverLookSpec": {
+    "Id": "DapperBeavers.Fur.SootPaws.IronTeeth",
+    "Factions": [
+      "IronTeeth"
+    ],
+    "Chance": 0.0376,
+    "Group": "DapperBeavers.Fur",
+    "Priority": 10,
+    "Mark": "DapperBeavers/DapperBeavers.Fur.SootPaws.IronTeeth",
+    "PictureSize": 512
+  }
+}

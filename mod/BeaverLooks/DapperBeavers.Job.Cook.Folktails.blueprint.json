@@ -1,0 +1,16 @@
+{
+  "BeaverLookSpec": {
+    "Id": "DapperBeavers.Job.Cook.Folktails",
+    "Factions": [
+      "Folktails"
+    ],
+    "Age": "Adult",
+    "Workplaces": [
+      "Grill.Folktails",
+      "Bakery.Folktails",
+      "Gristmill.Folktails"
+    ],
+    "Priority": 10,
+    "HatModel": "DapperBeavers/DapperBeavers.Job.Cook.Folktails.Model.blueprint"
+  }
+}
