@@ -2,7 +2,7 @@
 
 Better Beavers is a Timberborn mod that gives workers a hat that fits their job, and beavers more variety in fur, paws, tails and size. It only changes how they look.
 
-[Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3865503717) · [All my Timberborn mods](https://github.com/IsaacMujica/timberborn-mods)
+[Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3865503717) · [mod.io page](https://mod.io/g/timberborn/m/better-beavers) · [All my Timberborn mods](https://github.com/IsaacMujica/timberborn-mods)
 
 ![Folktails workers with hats of their jobs](pictures/01-folktails-workers.jpg)
 
