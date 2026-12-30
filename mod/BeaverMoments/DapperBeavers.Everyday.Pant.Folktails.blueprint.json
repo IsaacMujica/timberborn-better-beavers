@@ -1,0 +1,11 @@
+{
+  "BeaverMomentSpec": {
+    "Id": "DapperBeavers.Everyday.Pant.Folktails",
+    "Pose": "DapperBeavers.Pose.Pant.Folktails",
+    "When": "NeedIsLow",
+    "Need": "Thirst",
+    "Factions": [
+      "Folktails"
+    ]
+  }
+}

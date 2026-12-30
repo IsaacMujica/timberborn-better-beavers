@@ -1,0 +1,12 @@
+{
+  "BeaverActionSpec": {
+    "Id": "DapperBeavers.Seats.Talk",
+    "Buildings": [
+      "Campfire"
+    ],
+    "Slot": "Seat",
+    "Action": "DapperBeavers.Pose.Talk",
+    "Chance": 0.6,
+    "InTurns": true
+  }
+}

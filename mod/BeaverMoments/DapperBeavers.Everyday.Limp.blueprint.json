@@ -1,0 +1,8 @@
+{
+  "BeaverMomentSpec": {
+    "Id": "DapperBeavers.Everyday.Limp",
+    "Pose": "DapperBeavers.Pose.Limp",
+    "When": "NeedIsLow",
+    "Need": "Injury"
+  }
+}

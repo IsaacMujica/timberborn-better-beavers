@@ -1,0 +1,9 @@
+{
+  "BeaverMomentSpec": {
+    "Id": "DapperBeavers.Town.Point",
+    "Pose": "DapperBeavers.Pose.Point",
+    "When": "Firework",
+    "Within": 20,
+    "EveryHours": 2
+  }
+}

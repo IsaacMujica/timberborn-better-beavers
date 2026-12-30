@@ -1,0 +1,31 @@
+{
+  "BeaverPoseSpec": {
+    "Id": "DapperBeavers.Pose.Pant.Folktails",
+    "From": "Walking",
+    "Seconds": 1,
+    "Repeats": true,
+    "Shakes": 3,
+    "Keys": [
+      {
+        "At": 0,
+        "Head": {
+          "Nod": 9,
+          "Turn": 0,
+          "Tilt": 0,
+          "ShakeNod": 2.5
+        },
+        "Body": {
+          "Lean": 4,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      }
+    ],
+    "Things": [
+      {
+        "Model": "DapperBeavers/DapperBeavers.Thing.Tongue.Folktails.Model.blueprint",
+        "On": "Mouth"
+      }
+    ]
+  }
+}

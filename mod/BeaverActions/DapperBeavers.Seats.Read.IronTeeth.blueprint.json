@@ -1,0 +1,10 @@
+{
+  "BeaverActionSpec": {
+    "Id": "DapperBeavers.Seats.Read.IronTeeth",
+    "Buildings": [
+      "BL_Library.IronTeeth"
+    ],
+    "Slot": "School",
+    "Action": "DapperBeavers.Pose.Read.IronTeeth"
+  }
+}

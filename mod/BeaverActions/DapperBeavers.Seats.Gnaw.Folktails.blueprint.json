@@ -1,0 +1,11 @@
+{
+  "BeaverActionSpec": {
+    "Id": "DapperBeavers.Seats.Gnaw.Folktails",
+    "Buildings": [
+      "Bench.Folktails"
+    ],
+    "Slot": "Bench",
+    "Action": "DapperBeavers.Pose.Gnaw.Folktails",
+    "Chance": 0.35
+  }
+}

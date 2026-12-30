@@ -11,7 +11,7 @@ namespace DapperBeavers.Settings
         protected override void Configure() => Bind<SwitchSettings>().AsSingleton();
     }
 
-    /// <summary>Three switches. Package Beaver leaves out the looks whose id starts with the text of a switch that is off.</summary>
+    /// <summary>Seven switches. Package Beaver leaves out the looks, moments and actions whose id starts with the text of a switch that is off.</summary>
     public sealed class SwitchSettings : ModSettingsOwner
     {
         public SwitchSettings(ISettings settings, ModSettingsOwnerRegistry registry, ModRepository repository)
@@ -30,11 +30,17 @@ namespace DapperBeavers.Settings
 
         public ModSetting<bool> Fur { get; } = Switch(nameof(Fur));
 
+        public ModSetting<bool> EverydayMoves { get; } = Switch(nameof(EverydayMoves));
+
+        public ModSetting<bool> TownEvents { get; } = Switch(nameof(TownEvents));
+
+        public ModSetting<bool> AtSeats { get; } = Switch(nameof(AtSeats));
+
+        public ModSetting<bool> KitsAndBots { get; } = Switch(nameof(KitsAndBots));
+
         protected override void OnAfterLoad()
         {
-            JobHats.ValueChanged += (_, _) => Apply();
-            NoJobHats.ValueChanged += (_, _) => Apply();
-            Fur.ValueChanged += (_, _) => Apply();
+            foreach (var one in new[] { JobHats, NoJobHats, Fur, EverydayMoves, TownEvents, AtSeats, KitsAndBots }) one.ValueChanged += (_, _) => Apply();
             Apply();
         }
 
@@ -47,6 +53,10 @@ namespace DapperBeavers.Settings
             Looks.SetShown("DapperBeavers.Fur.", Fur.Value);
             Looks.SetShown("DapperBeavers.Coat.", Fur.Value);
             Looks.SetShown("DapperBeavers.Size.", Fur.Value);
+            Poses.SetShown("DapperBeavers.Everyday.", EverydayMoves.Value);
+            Poses.SetShown("DapperBeavers.Town.", TownEvents.Value);
+            Poses.SetShown("DapperBeavers.Seats.", AtSeats.Value);
+            Poses.SetShown("DapperBeavers.Kits.", KitsAndBots.Value);
         }
     }
 }

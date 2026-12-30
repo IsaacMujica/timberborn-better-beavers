@@ -1,0 +1,7 @@
+{
+  "BeaverMomentSpec": {
+    "Id": "DapperBeavers.Town.Slap",
+    "Pose": "DapperBeavers.Pose.Slap",
+    "When": "BadtideStarts"
+  }
+}

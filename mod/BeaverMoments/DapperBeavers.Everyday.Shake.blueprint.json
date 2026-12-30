@@ -1,0 +1,7 @@
+{
+  "BeaverMomentSpec": {
+    "Id": "DapperBeavers.Everyday.Shake",
+    "Pose": "DapperBeavers.Pose.Shake",
+    "When": "LeavesWater"
+  }
+}

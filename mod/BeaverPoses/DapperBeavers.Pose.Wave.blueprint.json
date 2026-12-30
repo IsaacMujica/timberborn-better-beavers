@@ -1,0 +1,47 @@
+{
+  "BeaverPoseSpec": {
+    "Id": "DapperBeavers.Pose.Wave",
+    "Age": "Adult",
+    "From": "Walking",
+    "Seconds": 3,
+    "Shakes": 8,
+    "Keys": [
+      {
+        "At": 0
+      },
+      {
+        "At": 0.22,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.235,
+          "Y": 0.21,
+          "Z": -0.065,
+          "ShakeX": 0.045
+        },
+        "Head": {
+          "Nod": -4,
+          "Turn": 14,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.8,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.235,
+          "Y": 0.21,
+          "Z": -0.065,
+          "ShakeX": 0.045
+        },
+        "Head": {
+          "Nod": -4,
+          "Turn": 14,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 1
+      }
+    ]
+  }
+}

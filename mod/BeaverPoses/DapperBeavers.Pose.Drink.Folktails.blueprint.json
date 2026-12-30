@@ -1,0 +1,155 @@
+{
+  "BeaverPoseSpec": {
+    "Id": "DapperBeavers.Pose.Drink.Folktails",
+    "Age": "Adult",
+    "From": "Sitting",
+    "Seconds": 10,
+    "Repeats": true,
+    "Keys": [
+      {
+        "At": 0,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.08,
+          "Y": -0.05,
+          "Z": 0.05
+        },
+        "Head": {
+          "Nod": 0,
+          "Turn": 0,
+          "Tilt": 0
+        },
+        "Body": {
+          "Lean": 0,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.3,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.08,
+          "Y": -0.05,
+          "Z": 0.05
+        },
+        "Head": {
+          "Nod": 2,
+          "Turn": 10,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.4,
+        "RightHand": {
+          "On": "Mouth",
+          "X": 0.012,
+          "Y": -0.02,
+          "Z": -0.005
+        },
+        "Head": {
+          "Nod": -2,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.46,
+        "RightHand": {
+          "On": "Mouth",
+          "X": 0.012,
+          "Y": -0.02,
+          "Z": -0.005
+        },
+        "Head": {
+          "Nod": -14,
+          "Turn": 0,
+          "Tilt": 0
+        },
+        "Body": {
+          "Lean": -4,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.56,
+        "RightHand": {
+          "On": "Mouth",
+          "X": 0.012,
+          "Y": -0.02,
+          "Z": -0.005
+        },
+        "Head": {
+          "Nod": -16,
+          "Turn": 0,
+          "Tilt": 0
+        },
+        "Body": {
+          "Lean": -4,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.62,
+        "RightHand": {
+          "On": "Mouth",
+          "X": 0.012,
+          "Y": -0.02,
+          "Z": -0.005
+        },
+        "Head": {
+          "Nod": 0,
+          "Turn": 0,
+          "Tilt": 0
+        },
+        "Body": {
+          "Lean": 0,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.72,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.08,
+          "Y": -0.05,
+          "Z": 0.05
+        },
+        "Head": {
+          "Nod": 4,
+          "Turn": -8,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 1,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.08,
+          "Y": -0.05,
+          "Z": 0.05
+        },
+        "Head": {
+          "Nod": 0,
+          "Turn": 0,
+          "Tilt": 0
+        },
+        "Body": {
+          "Lean": 0,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      }
+    ],
+    "Things": [
+      {
+        "Model": "DapperBeavers/DapperBeavers.Thing.Cup.Folktails.Model.blueprint",
+        "On": "RightHand",
+        "X": -0.012
+      }
+    ]
+  }
+}

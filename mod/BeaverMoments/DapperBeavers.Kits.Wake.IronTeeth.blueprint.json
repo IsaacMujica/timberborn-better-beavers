@@ -1,0 +1,13 @@
+{
+  "BeaverMomentSpec": {
+    "Id": "DapperBeavers.Kits.Wake.IronTeeth",
+    "Pose": "DapperBeavers.Pose.Wake",
+    "When": "NeedIsFine",
+    "Need": "Energy",
+    "Age": "Bot",
+    "Factions": [
+      "IronTeeth"
+    ],
+    "EveryHours": 12
+  }
+}

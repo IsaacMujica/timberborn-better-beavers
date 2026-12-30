@@ -1,0 +1,92 @@
+{
+  "BeaverPoseSpec": {
+    "Id": "DapperBeavers.Pose.Yawn",
+    "Age": "Adult",
+    "From": "Walking",
+    "Seconds": 3,
+    "Keys": [
+      {
+        "At": 0
+      },
+      {
+        "At": 0.25,
+        "RightHand": {
+          "On": "Mouth",
+          "X": 0.03,
+          "Y": -0.01,
+          "Z": 0.035
+        },
+        "Body": {
+          "Lean": 0,
+          "Turn": 0,
+          "Tilt": 0
+        },
+        "Head": {
+          "Nod": -8,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.45,
+        "RightHand": {
+          "On": "Mouth",
+          "X": 0.03,
+          "Y": -0.005,
+          "Z": 0.05
+        },
+        "Body": {
+          "Lean": -5,
+          "Turn": 0,
+          "Tilt": 0
+        },
+        "Head": {
+          "Nod": -20,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.65,
+        "RightHand": {
+          "On": "Mouth",
+          "X": 0.03,
+          "Y": -0.005,
+          "Z": 0.05
+        },
+        "Body": {
+          "Lean": -5,
+          "Turn": 0,
+          "Tilt": 0
+        },
+        "Head": {
+          "Nod": -20,
+          "Turn": 0,
+          "Tilt": 3
+        }
+      },
+      {
+        "At": 0.82,
+        "RightHand": {
+          "On": "Mouth",
+          "X": 0.03,
+          "Y": -0.01,
+          "Z": 0.035
+        },
+        "Body": {
+          "Lean": 0,
+          "Turn": 0,
+          "Tilt": 0
+        },
+        "Head": {
+          "Nod": 4,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 1
+      }
+    ]
+  }
+}

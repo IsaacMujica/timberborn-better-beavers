@@ -2,3 +2,7 @@ ID,Text,Comment
 DapperBeavers.Setting.JobHats,"Hats for jobs",
 DapperBeavers.Setting.NoJobHats,"Hats for beavers without a job",
 DapperBeavers.Setting.Fur,"Fur markings, coat tones and sizes",
+DapperBeavers.Setting.EverydayMoves,"Everyday moves: waving, yawning, stretching, limping",
+DapperBeavers.Setting.TownEvents,"Town events: cheering, clapping, tail slaps, fireworks",
+DapperBeavers.Setting.AtSeats,"At seats: talking, gnawing a stick, a drink, a book",
+DapperBeavers.Setting.KitsAndBots,"Kits and bots",

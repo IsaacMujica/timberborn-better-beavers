@@ -1,0 +1,9 @@
+{
+  "BeaverMomentSpec": {
+    "Id": "DapperBeavers.Town.Clap",
+    "Pose": "DapperBeavers.Pose.Clap",
+    "When": "BuildingFinished",
+    "Within": 8,
+    "EveryHours": 1
+  }
+}

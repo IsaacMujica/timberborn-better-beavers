@@ -1,0 +1,61 @@
+{
+  "BeaverPoseSpec": {
+    "Id": "DapperBeavers.Pose.Clap",
+    "Age": "Adult",
+    "From": "Standing",
+    "Seconds": 2.5,
+    "Shakes": 9,
+    "Keys": [
+      {
+        "At": 0
+      },
+      {
+        "At": 0.14,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.06,
+          "Y": 0.04,
+          "Z": 0.035,
+          "ShakeX": 0.038
+        },
+        "LeftHand": {
+          "On": "Chest",
+          "X": 0.06,
+          "Y": 0.04,
+          "Z": 0.035,
+          "ShakeX": 0.038
+        },
+        "Head": {
+          "Nod": -3,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.86,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.06,
+          "Y": 0.04,
+          "Z": 0.035,
+          "ShakeX": 0.038
+        },
+        "LeftHand": {
+          "On": "Chest",
+          "X": 0.06,
+          "Y": 0.04,
+          "Z": 0.035,
+          "ShakeX": 0.038
+        },
+        "Head": {
+          "Nod": -3,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 1
+      }
+    ]
+  }
+}

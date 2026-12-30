@@ -1,0 +1,224 @@
+{
+  "BeaverPoseSpec": {
+    "Id": "DapperBeavers.Pose.Gnaw.IronTeeth",
+    "Age": "Adult",
+    "From": "Sitting",
+    "Seconds": 8,
+    "Repeats": true,
+    "Shakes": 26,
+    "Keys": [
+      {
+        "At": 0,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.09,
+          "Y": -0.045,
+          "Z": 0.06
+        },
+        "LeftHand": {
+          "On": "Chest",
+          "X": 0.09,
+          "Y": -0.045,
+          "Z": 0.06
+        },
+        "Body": {
+          "Lean": 3,
+          "Turn": 0,
+          "Tilt": 0
+        },
+        "Head": {
+          "Nod": 14,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.09,
+        "RightHand": {
+          "On": "Mouth",
+          "X": 0.085,
+          "Y": 0.025,
+          "Z": 0.012
+        },
+        "LeftHand": {
+          "On": "Mouth",
+          "X": 0.085,
+          "Y": 0.025,
+          "Z": 0.012
+        },
+        "Body": {
+          "Lean": 3,
+          "Turn": 0,
+          "Tilt": 0
+        },
+        "Head": {
+          "Nod": 6,
+          "Turn": 0,
+          "Tilt": 0,
+          "ShakeNod": 3.5
+        }
+      },
+      {
+        "At": 0.38,
+        "RightHand": {
+          "On": "Mouth",
+          "X": 0.085,
+          "Y": 0.025,
+          "Z": 0.012
+        },
+        "LeftHand": {
+          "On": "Mouth",
+          "X": 0.085,
+          "Y": 0.025,
+          "Z": 0.012
+        },
+        "Body": {
+          "Lean": 3,
+          "Turn": 0,
+          "Tilt": 0
+        },
+        "Head": {
+          "Nod": 6,
+          "Turn": 0,
+          "Tilt": 0,
+          "ShakeNod": 3.5
+        }
+      },
+      {
+        "At": 0.47,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.09,
+          "Y": -0.045,
+          "Z": 0.06
+        },
+        "LeftHand": {
+          "On": "Chest",
+          "X": 0.09,
+          "Y": -0.045,
+          "Z": 0.06
+        },
+        "Body": {
+          "Lean": 3,
+          "Turn": 0,
+          "Tilt": 0
+        },
+        "Head": {
+          "Nod": 14,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.56,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.09,
+          "Y": -0.045,
+          "Z": 0.06
+        },
+        "LeftHand": {
+          "On": "Chest",
+          "X": 0.09,
+          "Y": -0.045,
+          "Z": 0.06
+        },
+        "Body": {
+          "Lean": 3,
+          "Turn": 0,
+          "Tilt": 0
+        },
+        "Head": {
+          "Nod": 14,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.65,
+        "RightHand": {
+          "On": "Mouth",
+          "X": 0.085,
+          "Y": 0.025,
+          "Z": 0.012
+        },
+        "LeftHand": {
+          "On": "Mouth",
+          "X": 0.085,
+          "Y": 0.025,
+          "Z": 0.012
+        },
+        "Body": {
+          "Lean": 3,
+          "Turn": 0,
+          "Tilt": 0
+        },
+        "Head": {
+          "Nod": 6,
+          "Turn": 0,
+          "Tilt": 0,
+          "ShakeNod": 3.5
+        }
+      },
+      {
+        "At": 0.9,
+        "RightHand": {
+          "On": "Mouth",
+          "X": 0.085,
+          "Y": 0.025,
+          "Z": 0.012
+        },
+        "LeftHand": {
+          "On": "Mouth",
+          "X": 0.085,
+          "Y": 0.025,
+          "Z": 0.012
+        },
+        "Body": {
+          "Lean": 3,
+          "Turn": 0,
+          "Tilt": 0
+        },
+        "Head": {
+          "Nod": 6,
+          "Turn": 0,
+          "Tilt": 0,
+          "ShakeNod": 3.5
+        }
+      },
+      {
+        "At": 1,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.09,
+          "Y": -0.045,
+          "Z": 0.06
+        },
+        "LeftHand": {
+          "On": "Chest",
+          "X": 0.09,
+          "Y": -0.045,
+          "Z": 0.06
+        },
+        "Body": {
+          "Lean": 3,
+          "Turn": 0,
+          "Tilt": 0
+        },
+        "Head": {
+          "Nod": 14,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      }
+    ],
+    "Things": [
+      {
+        "Model": "DapperBeavers/DapperBeavers.Thing.Stick.IronTeeth.Model.blueprint",
+        "On": "RightHand",
+        "X": -0.085,
+        "Z": 0.01
+      }
+    ]
+  }
+}

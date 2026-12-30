@@ -1,0 +1,11 @@
+{
+  "BeaverMomentSpec": {
+    "Id": "DapperBeavers.Everyday.Pant.IronTeeth",
+    "Pose": "DapperBeavers.Pose.Pant.IronTeeth",
+    "When": "NeedIsLow",
+    "Need": "Thirst",
+    "Factions": [
+      "IronTeeth"
+    ]
+  }
+}

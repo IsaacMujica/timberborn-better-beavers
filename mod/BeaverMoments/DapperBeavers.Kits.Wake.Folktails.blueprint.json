@@ -1,0 +1,13 @@
+{
+  "BeaverMomentSpec": {
+    "Id": "DapperBeavers.Kits.Wake.Folktails",
+    "Pose": "DapperBeavers.Pose.Wake",
+    "When": "NeedIsFine",
+    "Need": "Biofuel",
+    "Age": "Bot",
+    "Factions": [
+      "Folktails"
+    ],
+    "EveryHours": 12
+  }
+}

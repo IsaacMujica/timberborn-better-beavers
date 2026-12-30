@@ -1,0 +1,8 @@
+{
+  "BeaverMomentSpec": {
+    "Id": "DapperBeavers.Everyday.Yawn",
+    "Pose": "DapperBeavers.Pose.Yawn",
+    "When": "GoesToBed",
+    "Chance": 0.5
+  }
+}

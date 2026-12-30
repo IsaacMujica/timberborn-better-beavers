@@ -1,0 +1,7 @@
+{
+  "BeaverMomentSpec": {
+    "Id": "DapperBeavers.Town.Cheer",
+    "Pose": "DapperBeavers.Pose.Cheer",
+    "When": "WonderStarts"
+  }
+}

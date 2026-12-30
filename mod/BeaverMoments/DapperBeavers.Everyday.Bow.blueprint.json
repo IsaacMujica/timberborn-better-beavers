@@ -1,0 +1,8 @@
+{
+  "BeaverMomentSpec": {
+    "Id": "DapperBeavers.Everyday.Bow",
+    "Pose": "DapperBeavers.Pose.Bow",
+    "When": "SomebodyDied",
+    "Within": 5
+  }
+}

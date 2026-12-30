@@ -1,0 +1,54 @@
+{
+  "BeaverPoseSpec": {
+    "Id": "DapperBeavers.Pose.Salute",
+    "Age": "Bot",
+    "From": "Standing",
+    "Seconds": 2.5,
+    "Keys": [
+      {
+        "At": 0
+      },
+      {
+        "At": 0.24,
+        "RightHand": {
+          "On": "Brow",
+          "X": 0.1,
+          "Y": 0,
+          "Z": -0.02
+        },
+        "Body": {
+          "Lean": -5,
+          "Turn": 0,
+          "Tilt": 0
+        },
+        "Head": {
+          "Nod": -6,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.74,
+        "RightHand": {
+          "On": "Brow",
+          "X": 0.1,
+          "Y": 0,
+          "Z": -0.02
+        },
+        "Body": {
+          "Lean": -5,
+          "Turn": 0,
+          "Tilt": 0
+        },
+        "Head": {
+          "Nod": -6,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 1
+      }
+    ]
+  }
+}

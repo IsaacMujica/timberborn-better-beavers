@@ -1,0 +1,9 @@
+{
+  "BeaverMomentSpec": {
+    "Id": "DapperBeavers.Everyday.Wave",
+    "Pose": "DapperBeavers.Pose.Wave",
+    "When": "MeetsSomebody",
+    "Chance": 0.3,
+    "EveryHours": 6
+  }
+}

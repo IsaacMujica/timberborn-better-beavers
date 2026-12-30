@@ -1,0 +1,264 @@
+{
+  "BeaverPoseSpec": {
+    "Id": "DapperBeavers.Pose.Talk",
+    "Age": "Adult",
+    "From": "Sitting",
+    "Seconds": 10,
+    "Repeats": true,
+    "Keys": [
+      {
+        "At": 0,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.11,
+          "Y": -0.02,
+          "Z": -0.005
+        },
+        "LeftHand": {
+          "On": "Chest",
+          "X": 0.11,
+          "Y": -0.02,
+          "Z": -0.005
+        },
+        "Head": {
+          "Nod": 0,
+          "Turn": 0,
+          "Tilt": 0
+        },
+        "Body": {
+          "Lean": 0,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.06,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.2,
+          "Y": 0.09,
+          "Z": -0.005
+        },
+        "LeftHand": {
+          "On": "Chest",
+          "X": 0.11,
+          "Y": -0.01,
+          "Z": 0.005
+        },
+        "Head": {
+          "Nod": -4,
+          "Turn": 8,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.125,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.09,
+          "Y": 0.04,
+          "Z": 0.035
+        },
+        "LeftHand": {
+          "On": "Chest",
+          "X": 0.09,
+          "Y": 0.04,
+          "Z": 0.035
+        },
+        "Head": {
+          "Nod": 5,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.19,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.19,
+          "Y": 0.04,
+          "Z": -0.015
+        },
+        "LeftHand": {
+          "On": "Chest",
+          "X": 0.19,
+          "Y": 0.04,
+          "Z": -0.015
+        },
+        "Head": {
+          "Nod": -5,
+          "Turn": -6,
+          "Tilt": 4
+        }
+      },
+      {
+        "At": 0.25,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.11,
+          "Y": -0.02,
+          "Z": -0.005
+        },
+        "LeftHand": {
+          "On": "Chest",
+          "X": 0.2,
+          "Y": 0.09,
+          "Z": -0.005
+        },
+        "Head": {
+          "Nod": 3,
+          "Turn": -8,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.325,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.1,
+          "Y": 0.01,
+          "Z": 0.015
+        },
+        "LeftHand": {
+          "On": "Chest",
+          "X": 0.1,
+          "Y": 0.01,
+          "Z": 0.015
+        },
+        "Head": {
+          "Nod": 6,
+          "Turn": 0,
+          "Tilt": -3
+        },
+        "Body": {
+          "Lean": 0,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.4,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.18,
+          "Y": 0.11,
+          "Z": -0.025
+        },
+        "LeftHand": {
+          "On": "Chest",
+          "X": 0.18,
+          "Y": 0.11,
+          "Z": -0.025
+        },
+        "Head": {
+          "Nod": -8,
+          "Turn": 0,
+          "Tilt": 0
+        },
+        "Body": {
+          "Lean": -3,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.47,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.11,
+          "Y": -0.02,
+          "Z": -0.005
+        },
+        "LeftHand": {
+          "On": "Chest",
+          "X": 0.11,
+          "Y": -0.02,
+          "Z": -0.005
+        },
+        "Head": {
+          "Nod": 0,
+          "Turn": 4,
+          "Tilt": 0
+        },
+        "Body": {
+          "Lean": 0,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.52,
+        "RightHand": {
+          "On": "Free"
+        },
+        "LeftHand": {
+          "On": "Free"
+        },
+        "Head": {
+          "Nod": 0,
+          "Turn": 10,
+          "Tilt": 3
+        }
+      },
+      {
+        "At": 0.6,
+        "Head": {
+          "Nod": 8,
+          "Turn": 10,
+          "Tilt": 3
+        }
+      },
+      {
+        "At": 0.65,
+        "Head": {
+          "Nod": -2,
+          "Turn": 10,
+          "Tilt": 3
+        }
+      },
+      {
+        "At": 0.7,
+        "Head": {
+          "Nod": 8,
+          "Turn": 10,
+          "Tilt": 3
+        }
+      },
+      {
+        "At": 0.78,
+        "Head": {
+          "Nod": 0,
+          "Turn": 12,
+          "Tilt": 6
+        }
+      },
+      {
+        "At": 0.9,
+        "Head": {
+          "Nod": 5,
+          "Turn": 8,
+          "Tilt": 2
+        }
+      },
+      {
+        "At": 0.95,
+        "RightHand": {
+          "On": "Free"
+        },
+        "LeftHand": {
+          "On": "Free"
+        },
+        "Head": {
+          "Nod": 0,
+          "Turn": 4,
+          "Tilt": 0
+        },
+        "Body": {
+          "Lean": 0,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      }
+    ]
+  }
+}

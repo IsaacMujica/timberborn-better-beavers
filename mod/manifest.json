@@ -1,13 +1,13 @@
 {
   "Name": "Better Beavers",
-  "Version": "0.2.0.2",
+  "Version": "0.3.0.1",
   "Id": "LocalAI.DapperBeavers",
   "MinimumGameVersion": "1.1.2.9",
-  "Description": "Hats for the jobs that have none, hats for beavers without a job, and more variety in fur, paws, tails and size, for Folktails and Iron Teeth. Looks only: work, needs and speed stay the same.",
+  "Description": "Hats for the jobs that have none, hats for beavers without a job, more variety in fur, paws, tails and size, and beavers that wave, yawn, stretch, cheer and more, for Folktails and Iron Teeth. Work, needs and speed stay the same.",
   "RequiredMods": [
     {
       "Id": "LocalAI.BeaverKit",
-      "MinimumVersion": "0.9.0.0"
+      "MinimumVersion": "0.14.0.7"
     }
   ],
   "OptionalMods": [

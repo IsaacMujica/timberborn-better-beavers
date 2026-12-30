@@ -1,0 +1,34 @@
+{
+  "BeaverPoseSpec": {
+    "Id": "DapperBeavers.Pose.Limp",
+    "From": "Walking",
+    "Seconds": 1,
+    "Repeats": true,
+    "Keys": [
+      {
+        "At": 0.17,
+        "RightFoot": {
+          "Swing": 0.5
+        },
+        "Body": {
+          "Lean": 6,
+          "Turn": 0,
+          "Tilt": -7,
+          "X": -0.022,
+          "Y": -0.018
+        }
+      },
+      {
+        "At": 0.67,
+        "RightFoot": {
+          "Swing": 0.5
+        },
+        "Body": {
+          "Lean": 0,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      }
+    ]
+  }
+}

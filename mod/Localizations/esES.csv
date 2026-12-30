@@ -2,3 +2,7 @@ ID,Text,Comment
 DapperBeavers.Setting.JobHats,"Sombreros de los trabajos",
 DapperBeavers.Setting.NoJobHats,"Sombreros de los castores sin trabajo",
 DapperBeavers.Setting.Fur,"Marcas, tonos y tamaños de los castores",
+DapperBeavers.Setting.EverydayMoves,"Everyday moves: waving, yawning, stretching, limping",
+DapperBeavers.Setting.TownEvents,"Town events: cheering, clapping, tail slaps, fireworks",
+DapperBeavers.Setting.AtSeats,"At seats: talking, gnawing a stick, a drink, a book",
+DapperBeavers.Setting.KitsAndBots,"Kits and bots",

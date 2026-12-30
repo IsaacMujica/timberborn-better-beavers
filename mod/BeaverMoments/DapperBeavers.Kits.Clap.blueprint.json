@@ -1,0 +1,15 @@
+{
+  "BeaverMomentSpec": {
+    "Id": "DapperBeavers.Kits.Clap",
+    "When": "NearBuilding",
+    "Animation": "BeaverChild_idle_clapping",
+    "Seconds": 3,
+    "Age": "Kit",
+    "Buildings": [
+      "DanceHall.Folktails",
+      "DancePit.IronTeeth"
+    ],
+    "Within": 5,
+    "EveryHours": 1
+  }
+}

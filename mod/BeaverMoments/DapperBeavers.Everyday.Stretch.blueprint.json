@@ -1,0 +1,8 @@
+{
+  "BeaverMomentSpec": {
+    "Id": "DapperBeavers.Everyday.Stretch",
+    "Pose": "DapperBeavers.Pose.Stretch",
+    "When": "WakesUp",
+    "Chance": 0.5
+  }
+}

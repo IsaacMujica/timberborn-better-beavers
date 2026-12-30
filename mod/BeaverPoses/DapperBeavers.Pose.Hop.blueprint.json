@@ -1,0 +1,171 @@
+{
+  "BeaverPoseSpec": {
+    "Id": "DapperBeavers.Pose.Hop",
+    "Age": "Kit",
+    "From": "Walking",
+    "Seconds": 1,
+    "Repeats": true,
+    "Keys": [
+      {
+        "At": 0.05,
+        "Move": {
+          "Y": 0
+        },
+        "Body": {
+          "Lean": 10,
+          "Turn": 0,
+          "Tilt": 0,
+          "Y": -0.035
+        },
+        "Tail": {
+          "Up": 7
+        },
+        "RightFoot": {
+          "Swing": 0,
+          "Toes": 0
+        },
+        "LeftFoot": {
+          "Swing": 0,
+          "Toes": 0
+        }
+      },
+      {
+        "At": 0.17,
+        "RightFoot": {
+          "Swing": 0,
+          "Toes": 28
+        },
+        "LeftFoot": {
+          "Swing": 0,
+          "Toes": 28
+        }
+      },
+      {
+        "At": 0.27,
+        "Move": {
+          "Y": 0.07
+        },
+        "Body": {
+          "Lean": -7,
+          "Turn": 0,
+          "Tilt": 0,
+          "Y": 0.01
+        },
+        "Tail": {
+          "Up": 14
+        },
+        "RightFoot": {
+          "Swing": 0,
+          "Toes": 0
+        },
+        "LeftFoot": {
+          "Swing": 0,
+          "Toes": 0
+        }
+      },
+      {
+        "At": 0.45,
+        "Move": {
+          "Y": 0
+        },
+        "Body": {
+          "Lean": 10,
+          "Turn": 0,
+          "Tilt": 0,
+          "Y": -0.035
+        },
+        "Tail": {
+          "Up": 7
+        },
+        "RightFoot": {
+          "Swing": 0,
+          "Toes": 0
+        },
+        "LeftFoot": {
+          "Swing": 0,
+          "Toes": 0
+        }
+      },
+      {
+        "At": 0.55,
+        "Move": {
+          "Y": 0
+        },
+        "Body": {
+          "Lean": 10,
+          "Turn": 0,
+          "Tilt": 0,
+          "Y": -0.035
+        },
+        "Tail": {
+          "Up": 7
+        },
+        "RightFoot": {
+          "Swing": 0,
+          "Toes": 0
+        },
+        "LeftFoot": {
+          "Swing": 0,
+          "Toes": 0
+        }
+      },
+      {
+        "At": 0.67,
+        "RightFoot": {
+          "Swing": 0,
+          "Toes": 28
+        },
+        "LeftFoot": {
+          "Swing": 0,
+          "Toes": 28
+        }
+      },
+      {
+        "At": 0.77,
+        "Move": {
+          "Y": 0.07
+        },
+        "Body": {
+          "Lean": -7,
+          "Turn": 0,
+          "Tilt": 0,
+          "Y": 0.01
+        },
+        "Tail": {
+          "Up": 14
+        },
+        "RightFoot": {
+          "Swing": 0,
+          "Toes": 0
+        },
+        "LeftFoot": {
+          "Swing": 0,
+          "Toes": 0
+        }
+      },
+      {
+        "At": 0.95,
+        "Move": {
+          "Y": 0
+        },
+        "Body": {
+          "Lean": 10,
+          "Turn": 0,
+          "Tilt": 0,
+          "Y": -0.035
+        },
+        "Tail": {
+          "Up": 7
+        },
+        "RightFoot": {
+          "Swing": 0,
+          "Toes": 0
+        },
+        "LeftFoot": {
+          "Swing": 0,
+          "Toes": 0
+        }
+      }
+    ]
+  }
+}

@@ -1,1 +1,1 @@
-namespace BeaverKit { public static class Looks { public static void SetShown(string idStart, bool shown) { } } }
+namespace BeaverKit { public static class Looks { public static void SetShown(string idStart, bool shown) { } }  public static class Poses { public static void SetShown(string idStart, bool shown) { } } }

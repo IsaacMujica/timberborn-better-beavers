@@ -1,0 +1,10 @@
+{
+  "BeaverActionSpec": {
+    "Id": "DapperBeavers.Seats.Read.Folktails",
+    "Buildings": [
+      "BL_Library.Folktails"
+    ],
+    "Slot": "Seat",
+    "Action": "DapperBeavers.Pose.Read.Folktails"
+  }
+}

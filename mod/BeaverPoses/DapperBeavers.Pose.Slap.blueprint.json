@@ -1,0 +1,90 @@
+{
+  "BeaverPoseSpec": {
+    "Id": "DapperBeavers.Pose.Slap",
+    "Age": "Adult",
+    "From": "Standing",
+    "Seconds": 2,
+    "Keys": [
+      {
+        "At": 0.05,
+        "Tail": {
+          "Up": 0
+        },
+        "Body": {
+          "Lean": 0,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.3,
+        "Tail": {
+          "Up": 48
+        },
+        "Body": {
+          "Lean": 8,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.36,
+        "Tail": {
+          "Up": 48
+        },
+        "Body": {
+          "Lean": 8,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.42,
+        "Tail": {
+          "Up": -7
+        },
+        "Body": {
+          "Lean": 0,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.55,
+        "Tail": {
+          "Up": 34
+        },
+        "Body": {
+          "Lean": 6,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.6,
+        "Tail": {
+          "Up": 34
+        },
+        "Body": {
+          "Lean": 6,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.66,
+        "Tail": {
+          "Up": -7
+        },
+        "Body": {
+          "Lean": 0,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 1
+      }
+    ]
+  }
+}

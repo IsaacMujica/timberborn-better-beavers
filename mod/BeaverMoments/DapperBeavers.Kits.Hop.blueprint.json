@@ -1,0 +1,8 @@
+{
+  "BeaverMomentSpec": {
+    "Id": "DapperBeavers.Kits.Hop",
+    "Pose": "DapperBeavers.Pose.Hop",
+    "When": "Wanders",
+    "Chance": 0.35
+  }
+}

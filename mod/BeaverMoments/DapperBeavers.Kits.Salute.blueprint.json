@@ -1,0 +1,8 @@
+{
+  "BeaverMomentSpec": {
+    "Id": "DapperBeavers.Kits.Salute",
+    "Pose": "DapperBeavers.Pose.Salute",
+    "When": "GetsJob",
+    "Age": "Bot"
+  }
+}

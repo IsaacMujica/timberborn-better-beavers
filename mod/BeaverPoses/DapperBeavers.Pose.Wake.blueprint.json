@@ -1,0 +1,131 @@
+{
+  "BeaverPoseSpec": {
+    "Id": "DapperBeavers.Pose.Wake",
+    "Age": "Bot",
+    "From": "Standing",
+    "Seconds": 3,
+    "Shakes": 15,
+    "Keys": [
+      {
+        "At": 0
+      },
+      {
+        "At": 0.12,
+        "Head": {
+          "Nod": 20,
+          "Turn": 0,
+          "Tilt": 0
+        },
+        "Body": {
+          "Lean": 7,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.3,
+        "Head": {
+          "Nod": 20,
+          "Turn": 0,
+          "Tilt": 0,
+          "ShakeTurn": 4
+        },
+        "Body": {
+          "Lean": 7,
+          "Turn": 0,
+          "Tilt": 0,
+          "ShakeTurn": 2
+        }
+      },
+      {
+        "At": 0.45,
+        "Head": {
+          "Nod": 0,
+          "Turn": 0,
+          "Tilt": 0,
+          "ShakeTurn": 16
+        },
+        "Body": {
+          "Lean": 0,
+          "Turn": 0,
+          "Tilt": 0,
+          "ShakeTurn": 9
+        }
+      },
+      {
+        "At": 0.65,
+        "RightHand": {
+          "On": "Free"
+        },
+        "LeftHand": {
+          "On": "Free"
+        },
+        "Head": {
+          "Nod": 0,
+          "Turn": 0,
+          "Tilt": 0,
+          "ShakeTurn": 12
+        },
+        "Body": {
+          "Lean": 0,
+          "Turn": 0,
+          "Tilt": 0,
+          "ShakeTurn": 6
+        }
+      },
+      {
+        "At": 0.76,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.15,
+          "Y": 0,
+          "Z": -0.03
+        },
+        "LeftHand": {
+          "On": "Chest",
+          "X": 0.15,
+          "Y": 0,
+          "Z": -0.03
+        },
+        "Head": {
+          "Nod": -8,
+          "Turn": 0,
+          "Tilt": 0
+        },
+        "Body": {
+          "Lean": -4,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.86,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.15,
+          "Y": 0,
+          "Z": -0.03
+        },
+        "LeftHand": {
+          "On": "Chest",
+          "X": 0.15,
+          "Y": 0,
+          "Z": -0.03
+        },
+        "Head": {
+          "Nod": -8,
+          "Turn": 0,
+          "Tilt": 0
+        },
+        "Body": {
+          "Lean": -4,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "BeaverPoseSpec": {
+    "Id": "DapperBeavers.Pose.Read.IronTeeth",
+    "Age": "Adult",
+    "From": "Sitting",
+    "Seconds": 10,
+    "Repeats": true,
+    "Keys": [
+      {
+        "At": 0,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.075,
+          "Y": -0.005,
+          "Z": 0.055
+        },
+        "LeftHand": {
+          "On": "Chest",
+          "X": 0.075,
+          "Y": -0.005,
+          "Z": 0.055
+        },
+        "Head": {
+          "Nod": 14,
+          "Turn": -7,
+          "Tilt": 0
+        },
+        "Body": {
+          "Lean": 3,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.4,
+        "Head": {
+          "Nod": 17,
+          "Turn": 7,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.46,
+        "Head": {
+          "Nod": 15,
+          "Turn": -7,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.72,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.075,
+          "Y": -0.005,
+          "Z": 0.055
+        },
+        "Head": {
+          "Nod": 18,
+          "Turn": 7,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.78,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.12,
+          "Y": 0.05,
+          "Z": 0.06
+        },
+        "Head": {
+          "Nod": 16,
+          "Turn": 5,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.84,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.02,
+          "Y": 0.055,
+          "Z": 0.07
+        },
+        "Head": {
+          "Nod": 15,
+          "Turn": -5,
+          "Tilt": 0
+        }
+      },
+      {
+        "At": 0.92,
+        "RightHand": {
+          "On": "Chest",
+          "X": 0.075,
+          "Y": -0.005,
+          "Z": 0.055
+        },
+        "LeftHand": {
+          "On": "Chest",
+          "X": 0.075,
+          "Y": -0.005,
+          "Z": 0.055
+        },
+        "Head": {
+          "Nod": 14,
+          "Turn": -7,
+          "Tilt": 0
+        },
+        "Body": {
+          "Lean": 3,
+          "Turn": 0,
+          "Tilt": 0
+        }
+      }
+    ],
+    "Things": [
+      {
+        "Model": "DapperBeavers/DapperBeavers.Thing.Book.IronTeeth.Model.blueprint",
+        "On": "LeftHand",
+        "X": 0.075,
+        "Y": -0.01,
+        "Z": 0.005
+      }
+    ]
+  }
+}
